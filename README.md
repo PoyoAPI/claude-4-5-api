@@ -9,7 +9,7 @@ Focused server-side examples for building with the Claude 4.5 model family on Po
 
 Claude 4.5 is useful when teams need coding, agent, document, and assistant workflows with a clear path across Opus, Sonnet, and Haiku variants.
 
-[Model Page](https://poyo.ai/models/claude-4-5-api) | [Docs](https://docs.poyo.ai/api-manual/chat-series/claude-messages) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/claude-4-5-api) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/chat-series/claude-messages) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
